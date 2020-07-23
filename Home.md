@@ -2,6 +2,9 @@
 
 Aqui você encontra uma descrição detalhada do repositório e, no futuro, alguns tutoriais sobre análise de dados usando R e Python.
 
+* [Trabalhos acadêmicos](https://github.com/henriquepgomide/caRtola/wiki/Lista-de-trabalhos-acad%C3%AAmicos)
+* Tutoriais...
+
 
 ### Formato dos dados
 
